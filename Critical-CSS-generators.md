@@ -11,7 +11,7 @@ The advanced Critical CSS generator provided by **Style.Tools** goes a few steps
 
 ## Simple mode
 
-The simple Critical CSS generator is available for free. It is based on a snippet that was published by Paul Kinlan, head of Google Chrome webdeveloper relations team. The snippet uses a Chrome innovation called `getMatchedCSSRules` that was deprecated and has been removed since Chrome 63. 
+The simple Critical CSS generator is based on a snippet that was published by Paul Kinlan, head of Google Chrome webdeveloper relations team. The snippet uses a Chrome innovation called `getMatchedCSSRules` that was deprecated and has been removed since Chrome 63. 
 
 https://gist.github.com/PaulKinlan/6284142
 
