@@ -15,7 +15,7 @@ The simple Critical CSS generator is available for free. It is based on a snippe
 
 https://gist.github.com/PaulKinlan/6284142
 
-The simple generator uses an enhanced version of the script and supports other browsers via a polyfill. It enables to configure the above the fold view port for Critical CSS calculation.
+The simple generator uses an enhanced version of the script and supports other browsers via a . It enables to configure the above the fold view port for Critical CSS calculation.
 
 ![Simple Critical CSS generator](https://github.com/style-tools/browser-widget/blob/master/images/simple-critical-css-generator.png)
 
