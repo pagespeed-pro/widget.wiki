@@ -2,12 +2,12 @@ For best website performance, Google PageSpeed Insights [recommends](https://dev
 
 Creating critical CSS has remained difficult until this day of writing. A professional tool named [Penthouse.js](https://github.com/pocketjoso/penthouse) has been the best solution. The tool [Critical](https://github.com/addyosmani/critical) made by a Google engineer uses Penthouse.js interally.
 
-The Style.Tools widget provides access to two Critical CSS generator solutions.
+The **Style.Tools** widget provides access to two Critical CSS generator solutions.
 
 1. A simple script inspired by [this snippet](https://gist.github.com/PaulKinlan/6284142).
 2. An advanced generator based on PostCSS parser and inspired by [Penthouse.js](https://github.com/pocketjoso/penthouse).
 
-The advanced Critical CSS generator provided by Style.Tools goes a few steps further than Penthouse.js. It uses PostCSS instead of [csstree](https://github.com/csstree/csstree) for improved CSS parsing capabilities and is enhanced in many ways to provide a better quality result, for example by enabling to calculate the CSS based on multiple viewports to produce production ready Critical CSS with a single click.
+The advanced Critical CSS generator provided by **Style.Tools** goes a few steps further than Penthouse.js. It uses PostCSS instead of [csstree](https://github.com/csstree/csstree) for improved CSS parsing capabilities and is enhanced in many ways to provide a better quality result, for example by enabling to calculate the CSS based on multiple viewports to produce production ready Critical CSS with a single click.
 
 ## Simple mode
 
