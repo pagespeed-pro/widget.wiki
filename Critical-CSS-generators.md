@@ -11,11 +11,11 @@ The advanced Critical CSS generator provided by **Style.Tools** goes a few steps
 
 ## Simple mode
 
-The simple Critical CSS generator is based on a snippet that was published by Paul Kinlan, head of Chrome webdeveloper relations team. The snippet uses a Chrome innovation called `getMatchedCSSRules` which was deprecated and has been removed since Chrome 63. 
+The simple Critical CSS generator is available for free. It is based on a snippet that was published by Paul Kinlan, head of Google Chrome webdeveloper relations team. The snippet uses a Chrome innovation called `getMatchedCSSRules` that was deprecated and has been removed since Chrome 63. 
 
 https://gist.github.com/PaulKinlan/6284142
 
-The simple generator was enhanced and supports other browsers via a polyfill. It enables to set the above the fold view port for Critical CSS calculation.
+The simple generator uses an enhanced version of the script and supports other browsers via a polyfill. It enables to configure the above the fold view port for Critical CSS calculation.
 
 ![Simple Critical CSS generator](https://github.com/style-tools/browser-widget/blob/master/images/simple-critical-css-generator.png)
 
