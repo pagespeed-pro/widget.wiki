@@ -40,7 +40,7 @@ The professional generator provides several configuration options to fine tune t
 | `pseudoSelectorsToKeep` | An array of pseudo selectors to include in the Critical CSS. |
 | `maxElementsToCheckPerSelector`   | A maximum amount of elements to check for above the fold visibility. This setting can impact the speed of the generator. |
 | `maxEmbeddedBase64Length`   | The maximum size in bytes of Base64 encoded inline images to include in the Critical CSS. |
-| `renderWaitTime`   | A time in milliseconds to wait before testing for above visibility. This settings applies to view port change events, `onresize` etc. |
+| `renderWaitTime`   | A time in milliseconds to wait before testing for above the fold visibility. This settings applies to view port change events such as `onresize`. |
 | `strictParser`   | By default, the CSS is parsed using the fault tolerant [PostCSS Safe Parser](https://github.com/postcss/postcss-safe-parser) that automatically fixes syntax errors. This setting enables to use the strict parser. |
 
 ##### Example configuration
