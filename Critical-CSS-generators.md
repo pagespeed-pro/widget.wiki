@@ -73,3 +73,4 @@ The professional generator provides several configuration options to fine tune t
 }
 ```
 
+![](https://github.com/style-tools/browser-widget/blob/master/images/advanced-critical-css.png)
