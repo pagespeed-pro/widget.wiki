@@ -17,4 +17,57 @@ The quality of the extracted Critical CSS is often not that well, but it can pro
 
 ## Professional generator
 
+The **Advanced mode** generator is based on PostCSS parser and supports extracting Critical CSS for multiple viewports. The advantage of the solution compared to [Penthouse.js](https://github.com/pocketjoso/penthouse/) or [Critical](https://github.com/addyosmani/critical) is that it selectively supports async script injected stylesheets. This enables to create perfect quality Critical CSS with the minimum size - for all devices - with a single click.
+
+The professional generator provides several configuration options to fine tune the result. The configuration is easy to manage via a JSON editor.
+
+```json
+{
+  "viewports": [
+    "360x640",
+    "1300x900"
+  ],
+  "forceInclude": [
+    "*",
+    "*:before",
+    "*:after",
+    "html",
+    "body"
+  ],
+  "forceRemove": [],
+  "propertiesToRemove": [
+    "/(.*)transition(.*)/i",
+    "cursor",
+    "pointer-events",
+    "/(-webkit-)?tap-highlight-color/i",
+    "/(.*)user-select/i"
+  ],
+  "pseudoSelectorsToKeep": [
+    ":before",
+    ":after",
+    ":visited",
+    ":first-varter",
+    ":first-line"
+  ],
+  "maxElementsToCheckPerSelector": false,
+  "maxEmbeddedBase64Length": 1000,
+  "renderWaitTime": 100,
+  "strictParser": false
+}
+```
+
+### Options
+
+| Option                         | Description     |
+|--------------------------------|-----------------|
+| `viewports`        | An array of viewports in string format `1600x1200` (width x height). |
+| `forceInclude`     | An array of CSS selectors to forcefully include in the Critical CSS. |
+| `forceRemove`      | An array of CSS selectors to forcefully exclude from the Critical CSS. |
+| `propertiesToRemove` | An array of properties to remove. |
+| `pseudoSelectorsToKeep` | An array of pseudo selectors to include in the Critical CSS. |
+| `maxElementsToCheckPerSelector`   | A maximum amount of elements to check for above the fold visibility. This setting can impact the speed of the generator. |
+| `maxEmbeddedBase64Length`   | The maximum size in bytes of Base64 encoded inline images to include in the Critical CSS. |
+| `renderWaitTime`   | A time in milliseconds to wait before testing for above visibility. This settings applies to view port change events, `onresize` etc. |
+| `strictParser`   | By default, the CSS is parsed using the fault tolerant [PostCSS Safe Parser](https://github.com/postcss/postcss-safe-parser) that automatically fixes syntax errors. This setting enables to use the CSS strict parser. |
+
 
