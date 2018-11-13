@@ -21,6 +21,23 @@ The **Advanced mode** generator is based on PostCSS parser and supports extracti
 
 The professional generator provides several configuration options to fine tune the result. The configuration is easy to manage via a JSON editor.
 
+### Options
+
+| Option                         | Description     |
+|--------------------------------|-----------------|
+| `viewports`        | An array of viewports in string format `1600x1200` (width x height). |
+| `forceInclude`     | An array of CSS selectors to forcefully include in the Critical CSS. |
+| `forceRemove`      | An array of CSS selectors to forcefully exclude from the Critical CSS. |
+| `propertiesToRemove` | An array of properties to remove. |
+| `pseudoSelectorsToKeep` | An array of pseudo selectors to include in the Critical CSS. |
+| `maxElementsToCheckPerSelector`   | A maximum amount of elements to check for above the fold visibility. This setting can impact the speed of the generator. |
+| `maxEmbeddedBase64Length`   | The maximum size in bytes of Base64 encoded inline images to include in the Critical CSS. |
+| `renderWaitTime`   | A time in milliseconds to wait before testing for above visibility. This settings applies to view port change events, `onresize` etc. |
+| `strictParser`   | By default, the CSS is parsed using the fault tolerant [PostCSS Safe Parser](https://github.com/postcss/postcss-safe-parser) that automatically fixes syntax errors. This setting enables to use the CSS strict parser. |
+
+##### Example configuration
+
+
 ```json
 {
   "viewports": [
@@ -55,19 +72,4 @@ The professional generator provides several configuration options to fine tune t
   "strictParser": false
 }
 ```
-
-### Options
-
-| Option                         | Description     |
-|--------------------------------|-----------------|
-| `viewports`        | An array of viewports in string format `1600x1200` (width x height). |
-| `forceInclude`     | An array of CSS selectors to forcefully include in the Critical CSS. |
-| `forceRemove`      | An array of CSS selectors to forcefully exclude from the Critical CSS. |
-| `propertiesToRemove` | An array of properties to remove. |
-| `pseudoSelectorsToKeep` | An array of pseudo selectors to include in the Critical CSS. |
-| `maxElementsToCheckPerSelector`   | A maximum amount of elements to check for above the fold visibility. This setting can impact the speed of the generator. |
-| `maxEmbeddedBase64Length`   | The maximum size in bytes of Base64 encoded inline images to include in the Critical CSS. |
-| `renderWaitTime`   | A time in milliseconds to wait before testing for above visibility. This settings applies to view port change events, `onresize` etc. |
-| `strictParser`   | By default, the CSS is parsed using the fault tolerant [PostCSS Safe Parser](https://github.com/postcss/postcss-safe-parser) that automatically fixes syntax errors. This setting enables to use the CSS strict parser. |
-
 
