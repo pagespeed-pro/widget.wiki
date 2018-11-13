@@ -1,7 +1,13 @@
+For best website performance, Google PageSpeed Insights [recommends](https://developers.google.com/speed/docs/insights/PrioritizeVisibleContent) inlining the critical (above-the-fold) CSS of your page directly into the HTML. This eliminates additional roundtrips and allows the browser to paint the above-fold experience to your user's screen sooner. This is especially of great impact on the experience on mobile devices.
+
+Creating critical CSS has remained difficult until this day of writing. A professional tool named [Penthouse.js](https://github.com/pocketjoso/penthouse) has been the best solution. The tool [Critical](https://github.com/addyosmani/critical) made by a Google engineer uses Penthouse.js interally.
+
 The Style.Tools widget provides access to two Critical CSS generator solutions.
 
 1. A simple script inspired by [this snippet](https://gist.github.com/PaulKinlan/6284142).
 2. An advanced generator based on PostCSS parser and inspired by [Penthouse.js](https://github.com/pocketjoso/penthouse).
+
+The advanced Critical CSS generator provided by Style.Tools uses PostCSS for improved CSS parsing capabilities and is enhanced in many ways to provide better quality Critical CSS, for example by enabling to calculate the CSS based on multiple viewports to produce production ready - pixel perfect - Critical CSS with a single click.
 
 ## Simple mode
 
