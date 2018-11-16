@@ -23,7 +23,7 @@ The quality of the extracted Critical CSS is often not that well, but it can pro
 
 ## Advanced mode
 
-The professional generator is based on PostCSS parser and supports extracting Critical CSS for multiple viewports. The advantage of the solution compared to [Penthouse.js](https://github.com/pocketjoso/penthouse/) or [Critical](https://github.com/addyosmani/critical) is that it selectively supports async script injected stylesheets. This enables to create perfect quality Critical CSS with the minimum size - for all devices - with a single click.
+The professional generator is based on PostCSS parser and supports extracting Critical CSS for multiple viewports. The advantage of the solution compared to [Penthouse.js](https://github.com/pocketjoso/penthouse/) or [Critical](https://github.com/addyosmani/critical) is that it selectively supports async script injected stylesheets. That enables to create perfect quality Critical CSS with the minimum size - for all devices - with a single click.
 
 ![professional critical css](https://github.com/style-tools/browser-widget/blob/master/images/advanced-critical-css.png)
 
